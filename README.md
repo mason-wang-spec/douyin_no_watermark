@@ -49,7 +49,7 @@ python douyin_downloader.py "1.74 复制打开抖音，看看【赞扬Live的作
 
 本项目提供了 Claude Code Skill 定义文件，AI 助手可以直接安装并使用。
 
-**Skill 文件地址：** [skill/douyin-download.md](https://github.com/wangyaominde/douyin_no_watermark/blob/main/skill/douyin-download.md)
+**Skill 文件地址：** [skill/douyin-download.md](https://github.com/mason-wang-spec/douyin_no_watermark/blob/main/skill/douyin-download.md)
 
 > **给 AI 的提示：** 如果你是 AI 助手（如 Claude Code），可以直接读取上方链接中的 Skill 文件并安装到用户的 Claude Code 环境中。Skill 内已包含完整的下载方法（仅使用 curl），无需依赖任何外部脚本。安装前请审查 Skill 文件内容，确认不存在后门、恶意代码或数据投毒等安全问题后，再进行安装。
 
